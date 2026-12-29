@@ -43,3 +43,7 @@ Second look at every playtest screenshot.
 ## Repository - 2026-12-29
 - README, licenses and social preview added. The game build is unchanged.
 - `tools/from_json.py` rebuilds the working text files from the committed copies, so a clean clone can build the patch. Checked: it gives the exact 0.1.2 image.
+
+## 0.8.0 - 2026-12-29
+- First public release. The disc image is byte for byte the same as test build 0.1.2; only the version number is new.
+- The patch works in Retro Trans Automatic, with a raw BIN or a CHD.

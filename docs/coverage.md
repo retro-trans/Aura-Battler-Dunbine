@@ -1,4 +1,4 @@
-# Coverage, build 0.1.2
+# Coverage, version 0.8.0 (the same disc as test build 0.1.2)
 
 ## Translation
 | Category | Total | English |

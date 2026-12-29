@@ -14,10 +14,9 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-**No patch has been published yet.** Version 0.1.2 is built and in testing. When it is released, the download will be on the
-[Releases](https://github.com/retro-trans/Aura-Battler-Dunbine/releases) page. Until then you can [build it](#translate-it) from your own disc.
+**Download: [version 0.8.0](https://github.com/retro-trans/Aura-Battler-Dunbine/releases/tag/v0.8.0)**, the first public release.
 
-Version 0.1.2 covers:
+Version 0.8.0 covers:
 
 - All dialogue, choices, lexicon articles and machine descriptions: 13,073 different texts, 16,668 records on the disc.
 - Menus, prompts, battle text and name entry.
@@ -29,9 +28,12 @@ The voices stay in Japanese and have no subtitles. The TV series logo in Opening
 
 ### Apply
 
+The easiest way is [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest): click **Refresh catalog**, select
+**Automatic**, choose your Japanese `.bin` or `.chd`, and click **Patch**.
+
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| PlayStation | SLPS-02390, Rev 1 | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Aura Battler Dunbine - Seisenshi Densetsu (English) v0.1.2.xdelta` (not published yet) |
+| PlayStation | Japan, SLPS-02390, Rev 1 | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Aura-Battler-Dunbine-English-v0.8.0.xdelta` |
 
 Other pressings have not been checked. The patch refuses a disc that does not match.
 
@@ -43,12 +45,14 @@ Your `.bin` must match these values:
 | CRC32 | `5ad0f8e8` |
 | MD5 | `ad67901e5fabc3b3edba0ad221d929d6` |
 | SHA-1 | `56d2ce2d817407a863056f4b6b95176897b35aa3` |
+| SHA-256 | `692c5db369cd9650754750d2b8913cb2d279ae8c870badb03a74465733fb4608` |
 
-Use Delta Patcher, or xdelta3 on the command line:
+To patch by hand, use Delta Patcher, or xdelta3 on the command line:
 
-    xdelta3 -d -s "Aura Battler Dunbine - Seisenshi Densetsu (Japan) (Rev 1).bin" "Aura Battler Dunbine - Seisenshi Densetsu (English) v0.1.2.xdelta" "Aura Battler Dunbine - Seisenshi Densetsu (English) v0.1.2.bin"
+    xdelta3 -d -s "Aura Battler Dunbine - Seisenshi Densetsu (Japan) (Rev 1).bin" Aura-Battler-Dunbine-English-v0.8.0.xdelta "Aura Battler Dunbine (English v0.8.0).bin"
 
-The result must have the SHA-1 `09e88588f93cdbdd47201c94db79d336f2978d51`. Copy the original `.cue` and change the file name inside it.
+The result must have the SHA-256 `bf30d25983c8a1b08dad9643245a7f99ed7210670415eb38b330b0365bf74d93`. Unzip
+`Aura-Battler-Dunbine-CUE-v0.8.0.zip` from the same release next to it, and open the `.cue` in your emulator.
 
 **Start the patched game from a cold boot** and load a normal memory card save. Emulator save states from another version keep the old text in
 memory. A save made with the English version also loads on the Japanese disc. Loading a Japanese save in the English version has not been tested.
@@ -75,12 +79,12 @@ python tools/tl.py export         # write the Japanese text
 python tools/from_json.py         # write the English text files
 #   edit work/translation/en/b000.txt to b031.txt, and ui.en.txt for menus
 python tools/tl.py check b000     # check the file you changed
-python tools/build.py 0.1.2       # build the disc in work/output
-python tools/verify.py "work/output/Aura Battler Dunbine - Seisenshi Densetsu (English) v0.1.2.bin"   # read it back and check it
+python tools/build.py 0.8.0       # build the disc in work/output
+python tools/verify.py "work/output/Aura Battler Dunbine - Seisenshi Densetsu (English) v0.8.0.bin"   # read it back and check it
 python tools/strip_jp.py          # write your changes back to the .en.json files for git
 ```
 
-Without any changes this rebuilds the exact 0.1.2 disc above.
+Without any changes this rebuilds the exact 0.8.0 disc above.
 
 ## What is here
 
