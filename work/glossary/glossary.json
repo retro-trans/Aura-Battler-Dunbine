@@ -1,0 +1,2381 @@
+{
+ "characters": [
+  {
+   "id": 1,
+   "jp": "ショウ・ザマ",
+   "en": "Sho Zama",
+   "short": "Sho",
+   "gender": "male",
+   "notes": "18, Japanese holy warrior. Hot-blooded, blunt, young casual speech",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 2,
+   "jp": "マーベル・フローズン",
+   "en": "Marvel Frozen",
+   "short": "Marvel",
+   "gender": "female",
+   "notes": "18, Texan holy warrior. Calm, principled, frank",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 3,
+   "jp": "ニー・ギブン",
+   "en": "Nie Givun",
+   "short": "Nie",
+   "gender": "male",
+   "notes": "23, heir of House Givun, captain of the Zelana. Serious, impatient, leaderly",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 4,
+   "jp": "キーン・キッス",
+   "en": "Keen Kiss",
+   "short": "Keen",
+   "gender": "female",
+   "notes": "16, pilot. Cheerful, lively",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 5,
+   "jp": "ロムン・ギブン",
+   "en": "Romun Givun",
+   "short": "Romun",
+   "gender": "male",
+   "notes": "46, lord, Nie's father. Shrewd, courteous",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "own romanisation"
+   ]
+  },
+  {
+   "id": 6,
+   "jp": "ドワ・グロウ",
+   "en": "Dwa Glow",
+   "short": "Dwa",
+   "gender": "male",
+   "notes": "Zelana helmsman. Plain-spoken crewman",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "series knowledge, no page checked"
+   ]
+  },
+  {
+   "id": 7,
+   "jp": "ドルプル・ギロン",
+   "en": "Dolpul Giron",
+   "short": "Dolpul",
+   "gender": "male",
+   "notes": "Zelana engineer. Practical",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "series knowledge, no page checked"
+   ]
+  },
+  {
+   "id": 8,
+   "jp": "ホン・ワン",
+   "en": "Hon Wan",
+   "short": "Hon",
+   "gender": "unknown",
+   "notes": "Garou Ran scout serving the Givuns",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 9,
+   "jp": "ドレイク・ルフト",
+   "en": "Drake Luft",
+   "short": "Drake",
+   "gender": "male",
+   "notes": "43, lord then king of A, chief antagonist. Bold, calculating, weighty formal speech. Retainers call him \"my lord\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 10,
+   "jp": "リムル・ルフト",
+   "en": "Rimul Luft",
+   "short": "Rimul",
+   "gender": "female",
+   "notes": "17, Drake's daughter, loves Nie. Sheltered, wilful, polite",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 11,
+   "jp": "ルーザ・ルフト",
+   "en": "Luza Luft",
+   "short": "Luza",
+   "gender": "female",
+   "notes": "38, Drake's wife. Proud, cutting, cruel",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 12,
+   "jp": "バーン・バニングス",
+   "en": "Burne Bannings",
+   "short": "Burne",
+   "gender": "male",
+   "notes": "23, Drake's knight commander. Proud, stiff military speech",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 13,
+   "jp": "黒騎士",
+   "en": "Black Knight",
+   "short": "Black Knight",
+   "gender": "male",
+   "notes": "Masked Burne. Hate-filled, theatrical. Do not reveal identity where the text hides it",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 14,
+   "jp": "ガラリア・ニャムヒー",
+   "en": "Garalia Nyamhee",
+   "short": "Garalia",
+   "gender": "female",
+   "notes": "21, Drake knight. Hungry for glory, sharp soldierly speech",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 15,
+   "jp": "ショット・ウェポン",
+   "en": "Shott Weapon",
+   "short": "Shott",
+   "gender": "male",
+   "notes": "28, Californian inventor of Aura Machines. Cool, sardonic",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 16,
+   "jp": "ゼット・ライト",
+   "en": "Zet Light",
+   "short": "Zet",
+   "gender": "male",
+   "notes": "American engineer. Blunt craftsman",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "own romanisation"
+   ]
+  },
+  {
+   "id": 17,
+   "jp": "トッド・ギネス",
+   "en": "Todd Guinness",
+   "short": "Todd",
+   "gender": "male",
+   "notes": "23, Bostonian holy warrior. Breezy, cocky, slangy",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 18,
+   "jp": "トカマク・ロブスキー",
+   "en": "Tokamak Robsky",
+   "short": "Tokamak",
+   "gender": "male",
+   "notes": "22, ex-soldier from Kharkov, holy warrior. Easygoing",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "series knowledge, no page checked"
+   ]
+  },
+  {
+   "id": 19,
+   "jp": "ミュージィ・ポー",
+   "en": "Musy Poe",
+   "short": "Musy",
+   "gender": "female",
+   "notes": "Rimul's music tutor turned warrior, devoted to Shott",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "own romanisation"
+   ]
+  },
+  {
+   "id": 20,
+   "jp": "ジェリル・クチビ",
+   "en": "Jeryll Coochibie",
+   "short": "Jeryll",
+   "gender": "female",
+   "notes": "22, Irish rock singer, holy warrior. Violent, coarse, mocking",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 21,
+   "jp": "アレン・ブレディ",
+   "en": "Allen Brady",
+   "short": "Allen",
+   "gender": "male",
+   "notes": "US Air Force pilot, holy warrior. Overconfident, relaxed",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "own romanisation"
+   ]
+  },
+  {
+   "id": 22,
+   "jp": "フェイ・チェンカ",
+   "en": "Fei Chenka",
+   "short": "Fei",
+   "gender": "male",
+   "notes": "Chinese actor, holy warrior. Level-headed, slightly affected",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "game text"
+   ]
+  },
+  {
+   "id": 23,
+   "jp": "ミズル・ズロム",
+   "en": "Mizuru Zurom",
+   "short": "Mizuru",
+   "gender": "male",
+   "notes": "Drake officer, ship captain",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "series knowledge, no page checked"
+   ]
+  },
+  {
+   "id": 24,
+   "jp": "ドレイク兵",
+   "en": "Drake Soldier",
+   "short": "Drake Soldier",
+   "gender": "unknown",
+   "notes": "soldier",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 25,
+   "jp": "シーラ・ラパーナ",
+   "en": "Ciela Lapana",
+   "short": "Ciela",
+   "gender": "female",
+   "notes": "17, queen of Na. Dignified, regal, resolute",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 26,
+   "jp": "カワッセ・グー",
+   "en": "Kawasse Goo",
+   "short": "Kawasse",
+   "gender": "male",
+   "notes": "Ciela's retainer, captain of the Gran-Garan. Loyal, formal",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "series knowledge, no page checked"
+   ]
+  },
+  {
+   "id": 27,
+   "jp": "ナの国兵士",
+   "en": "Na Soldier",
+   "short": "Na Soldier",
+   "gender": "unknown",
+   "notes": "soldier",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 28,
+   "jp": "ピネガン・ハンム",
+   "en": "Pinegan Humm",
+   "short": "Pinegan",
+   "gender": "male",
+   "notes": "King of Mi, Elle's father",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 29,
+   "jp": "エレ・ハンム",
+   "en": "Elle Humm",
+   "short": "Elle",
+   "gender": "female",
+   "notes": "13, princess of Mi, later queen of Rau, psychic. Gentle, earnest",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 30,
+   "jp": "パットフット・ハンム",
+   "en": "Patfoot Humm",
+   "short": "Patfoot",
+   "gender": "female",
+   "notes": "Queen of Mi, Phaezon's daughter",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "own romanisation"
+   ]
+  },
+  {
+   "id": 31,
+   "jp": "ミの国兵士",
+   "en": "Mi Soldier",
+   "short": "Mi Soldier",
+   "gender": "unknown",
+   "notes": "soldier",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 32,
+   "jp": "フォイゾン・ゴウ",
+   "en": "Phaezon Gow",
+   "short": "Phaezon",
+   "gender": "male",
+   "notes": "Old king of Rau. Martial, upright, \"washi\" speech: weighty",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 33,
+   "jp": "エイブ・タマリ",
+   "en": "Eib Tamari",
+   "short": "Eib",
+   "gender": "male",
+   "notes": "Phaezon's retainer, ship captain. Gruff elder",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "series knowledge, no page checked"
+   ]
+  },
+  {
+   "id": 34,
+   "jp": "ナブロの隊長",
+   "en": "Nabro Captain",
+   "short": "Nabro Captain",
+   "gender": "unknown",
+   "notes": "fort commander",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 35,
+   "jp": "プラドン",
+   "en": "Pradon",
+   "short": "Pradon",
+   "gender": "unknown",
+   "notes": "Rau retainer, chivalrous",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 36,
+   "jp": "ラウの国兵士",
+   "en": "Rau Soldier",
+   "short": "Rau Soldier",
+   "gender": "unknown",
+   "notes": "soldier",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 37,
+   "jp": "チャム・ファウ",
+   "en": "Cham Huau",
+   "short": "Cham",
+   "gender": "female",
+   "notes": "Mi Ferario, Sho's companion. Bratty, chatty, childish",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 38,
+   "jp": "エル・フィノ",
+   "en": "El Fino",
+   "short": "El",
+   "gender": "female",
+   "notes": "Mi Ferario serving Ciela. Big-sisterly, rude",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 39,
+   "jp": "ベル・アール",
+   "en": "Bell Ahl",
+   "short": "Bell",
+   "gender": "female",
+   "notes": "Young Mi Ferario serving Ciela. Babyish crybaby",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "series knowledge, no page checked"
+   ]
+  },
+  {
+   "id": 40,
+   "jp": "シルキー・マウ",
+   "en": "Silky Mau",
+   "short": "Silky",
+   "gender": "female",
+   "notes": "E Ferario held by Drake to summon warriors. Soft, sorrowful",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 41,
+   "jp": "ナックル・ビー",
+   "en": "Knuckle Bee",
+   "short": "Knuckle",
+   "gender": "female",
+   "notes": "E Ferario fallen among the Garou Ran. Coarse",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "series knowledge, no page checked"
+   ]
+  },
+  {
+   "id": 42,
+   "jp": "ジャコバ・アオン",
+   "en": "Jacoba Aon",
+   "short": "Jacoba",
+   "gender": "female",
+   "notes": "Head of the Ferario. Haughty, archaic",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 44,
+   "jp": "フラオン・エルフ",
+   "en": "Fraon Elf",
+   "short": "Fraon",
+   "gender": "male",
+   "notes": "King of A. Petty, arrogant, capricious",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 45,
+   "jp": "イセル・ハレル",
+   "en": "Isel Harel",
+   "short": "Isel",
+   "gender": "unknown",
+   "notes": "officer of A, polite. Check scene for pronoun",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 46,
+   "jp": "キャン・プット",
+   "en": "Can Putt",
+   "short": "Can",
+   "gender": "unknown",
+   "notes": "retainer of King Fraon",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 47,
+   "jp": "アの国兵士",
+   "en": "A Soldier",
+   "short": "A Soldier",
+   "gender": "unknown",
+   "notes": "soldier of the Land of A",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 48,
+   "jp": "ビショット・ハッタ",
+   "en": "Bishot Hate",
+   "short": "Bishot",
+   "gender": "male",
+   "notes": "King of Ku. Affected dandy, smooth, polite",
+   "source": [
+    "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 49,
+   "jp": "ハラム・サドキン",
+   "en": "Haram Sadkin",
+   "short": "Haram",
+   "gender": "unknown",
+   "notes": "Ku officer",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 50,
+   "jp": "ベロー・フロン",
+   "en": "Bello Fron",
+   "short": "Bello",
+   "gender": "unknown",
+   "notes": "Ku officer, loyal to King Bishot",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 51,
+   "jp": "ガラミティ・マンガン",
+   "en": "Garamity Mangan",
+   "short": "Garamity",
+   "gender": "male",
+   "notes": "Leader of the Red Three Knights of Ku",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "series knowledge, no page checked"
+   ]
+  },
+  {
+   "id": 52,
+   "jp": "ダー",
+   "en": "Da",
+   "short": "Da",
+   "gender": "unknown",
+   "notes": "Red Three Knights",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 53,
+   "jp": "ニエット",
+   "en": "Nyet",
+   "short": "Nyet",
+   "gender": "unknown",
+   "notes": "Red Three Knights",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 54,
+   "jp": "クの国兵士",
+   "en": "Ku Soldier",
+   "short": "Ku Soldier",
+   "gender": "unknown",
+   "notes": "soldier",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 55,
+   "jp": "アメリカ大統領",
+   "en": "US President",
+   "short": "President",
+   "gender": "unknown",
+   "notes": "president",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 56,
+   "jp": "イギリス女王",
+   "en": "Queen of England",
+   "short": "British Queen",
+   "gender": "female",
+   "notes": "queen",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 57,
+   "jp": "ニジェンスキー",
+   "en": "Nijinsky",
+   "short": "Nijinsky",
+   "gender": "male",
+   "notes": "Soviet secretary, cunning",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 58,
+   "jp": "ノルウェー大統領",
+   "en": "Norwegian President",
+   "short": "President",
+   "gender": "unknown",
+   "notes": "firm defender of citizens",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 59,
+   "jp": "マグガバン",
+   "en": "McGovern",
+   "short": "McGovern",
+   "gender": "unknown",
+   "notes": "US officer",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 60,
+   "jp": "ラナ・パーキンスン",
+   "en": "Lana Parkinson",
+   "short": "Lana",
+   "gender": "female",
+   "notes": "IBN staff, dealmaker",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "series knowledge, no page checked"
+   ]
+  },
+  {
+   "id": 61,
+   "jp": "チャーリー・カミングス",
+   "en": "Charlie Cummings",
+   "short": "Charlie",
+   "gender": "male",
+   "notes": "IBN New Delhi staff",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "series knowledge, no page checked"
+   ]
+  },
+  {
+   "id": 62,
+   "jp": "皆川三等海尉",
+   "en": "Ensign Minagawa",
+   "short": "Minagawa",
+   "gender": "male",
+   "notes": "Japanese officer, courteous",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "series knowledge, no page checked"
+   ]
+  },
+  {
+   "id": 63,
+   "jp": "仕官",
+   "en": "Officer",
+   "short": "Officer",
+   "gender": "unknown",
+   "notes": "",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 64,
+   "jp": "エンタープライズ艦長",
+   "en": "Enterprise Captain",
+   "short": "Captain",
+   "gender": "unknown",
+   "notes": "",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 65,
+   "jp": "トルストール・チェシレンコ",
+   "en": "Tolstol Cheshirenko",
+   "short": "Tolstol",
+   "gender": "male",
+   "notes": "Soviet officer, gallant toward Elle",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 66,
+   "jp": "スコット艦長",
+   "en": "Captain Scott",
+   "short": "Scott",
+   "gender": "male",
+   "notes": "US carrier captain, bold",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "series knowledge, no page checked"
+   ]
+  },
+  {
+   "id": 67,
+   "jp": "司令官",
+   "en": "Commander",
+   "short": "Commander",
+   "gender": "unknown",
+   "notes": "",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 68,
+   "jp": "書記長",
+   "en": "General Secretary",
+   "short": "Gen. Secretary",
+   "gender": "unknown",
+   "notes": "",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 69,
+   "jp": "ギリシャ軍司令",
+   "en": "Greek Commander",
+   "short": "Greek Cmdr.",
+   "gender": "unknown",
+   "notes": "",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 70,
+   "jp": "ジェット戦闘機パイロット",
+   "en": "Jet Fighter Pilot",
+   "short": "Pilot",
+   "gender": "unknown",
+   "notes": "",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 71,
+   "jp": "ゴド・オン",
+   "en": "Godo On",
+   "short": "Godo",
+   "gender": "unknown",
+   "notes": "Garou Ran chief",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 72,
+   "jp": "シン・ドロ",
+   "en": "Shin Dro",
+   "short": "Shin Dro",
+   "gender": "unknown",
+   "notes": "Garou Ran leader",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン"
+   ]
+  },
+  {
+   "id": 73,
+   "jp": "ガロウ・ラン男１",
+   "en": "Garou Ran Man 1",
+   "short": "Garou Ran 1",
+   "gender": "male",
+   "notes": "thug",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 74,
+   "jp": "ガロウ・ラン男２",
+   "en": "Garou Ran Man 2",
+   "short": "Garou Ran 2",
+   "gender": "male",
+   "notes": "thug",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 75,
+   "jp": "ガロウ・ラン男３",
+   "en": "Garou Ran Man 3",
+   "short": "Garou Ran 3",
+   "gender": "male",
+   "notes": "thug",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 76,
+   "jp": "ボウ・ダトラ",
+   "en": "Bow Datra",
+   "short": "Bow",
+   "gender": "unknown",
+   "notes": "works at the machine hall of Ri (engineer reports)",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 77,
+   "jp": "リの国兵士",
+   "en": "Ri Soldier",
+   "short": "Ri Soldier",
+   "gender": "unknown",
+   "notes": "soldier",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 78,
+   "jp": "シュンジ・イザワ",
+   "en": "Shunji Izawa",
+   "short": "{N}",
+   "gender": "male",
+   "notes": "player, Earth-born king of Ri. Polite to elders and allies, plain and warm to friends",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "game text"
+   ]
+  },
+  {
+   "id": 79,
+   "jp": "ガロウ・ラン女１",
+   "en": "Garou Ran Woman 1",
+   "short": "Garou Ran 1",
+   "gender": "female",
+   "notes": "thug",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 80,
+   "jp": "ガロウ・ラン女２",
+   "en": "Garou Ran Woman 2",
+   "short": "Garou Ran 2",
+   "gender": "female",
+   "notes": "thug",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 81,
+   "jp": "ガロウ・ラン女３",
+   "en": "Garou Ran Woman 3",
+   "short": "Garou Ran 3",
+   "gender": "female",
+   "notes": "thug",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 82,
+   "jp": "サーラ・ティップ",
+   "en": "Sara Tip",
+   "short": "Sara",
+   "gender": "female",
+   "notes": "Garou Ran spy of Ri. Frank, brash, irreverent",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 83,
+   "jp": "フィナ・エスティナ",
+   "en": "Fina Estina",
+   "short": "Fina",
+   "gender": "unknown",
+   "notes": "Mi Ferario with amnesia, the player's companion. Shy at first, polite, warms up. Use scene evidence for pronouns",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 84,
+   "jp": "ゴード・トルール",
+   "en": "Ghord Trurl",
+   "short": "Ghord",
+   "gender": "male",
+   "notes": "Wise king of Ri. Kind, dignified",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 85,
+   "jp": "オウエン・アグライト",
+   "en": "Owen Aglight",
+   "short": "Owen",
+   "gender": "unknown",
+   "notes": "Elder statesman of Ri. Very polite, old-fashioned",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 86,
+   "jp": "ザン・ブラス",
+   "en": "Zan Brass",
+   "short": "Zan",
+   "gender": "male",
+   "notes": "Knight commander of Ri. Folksy, wry veteran",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 87,
+   "jp": "レン・ブラス",
+   "en": "Ren Brass",
+   "short": "Ren",
+   "gender": "male",
+   "notes": "Zan's son, knight. Earnest, idealistic, polite",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 88,
+   "jp": "ラージャ・デスト",
+   "en": "Raja Dest",
+   "short": "Raja",
+   "gender": "unknown",
+   "notes": "knight",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 89,
+   "jp": "バラフ・クリエ",
+   "en": "Baraf Crie",
+   "short": "Baraf",
+   "gender": "unknown",
+   "notes": "knight",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 90,
+   "jp": "ナラシ・ハモニ",
+   "en": "Narasi Hamoni",
+   "short": "Narasi",
+   "gender": "unknown",
+   "notes": "knight",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 91,
+   "jp": "修羅",
+   "en": "Shura",
+   "short": "Shura",
+   "gender": "male",
+   "notes": "Masked knight (Sho). Vengeful. Do not reveal identity where hidden",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "game text"
+   ]
+  },
+  {
+   "id": 92,
+   "jp": "ヴァルキリア",
+   "en": "Valkyria",
+   "short": "Valkyria",
+   "gender": "female",
+   "notes": "Masked woman knight (Garalia)",
+   "source": [
+    "https://ja.wikipedia.org/wiki/聖戦士ダンバイン",
+    "game text"
+   ]
+  },
+  {
+   "id": 94,
+   "jp": "ドレイク軍エリート兵",
+   "en": "Drake Elite Soldier",
+   "short": "Elite Soldier",
+   "gender": "unknown",
+   "notes": "",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 95,
+   "jp": "クの国近衛兵",
+   "en": "Ku Royal Guard",
+   "short": "Ku Guard",
+   "gender": "unknown",
+   "notes": "",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 96,
+   "jp": "「黒金の刃」騎士団兵",
+   "en": "Black Blade Knight",
+   "short": "Black Blade",
+   "gender": "unknown",
+   "notes": "",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 97,
+   "jp": "ラウの国近衛兵",
+   "en": "Rau Royal Guard",
+   "short": "Rau Guard",
+   "gender": "unknown",
+   "notes": "",
+   "source": [
+    "game text"
+   ]
+  },
+  {
+   "id": 98,
+   "jp": "シーラ・ラパーナ親衛隊",
+   "en": "Ciela's Royal Guard",
+   "short": "Ciela's Guard",
+   "gender": "unknown",
+   "notes": "",
+   "source": [
+    "game text"
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "jp": [
+    "バイストン・ウェル"
+   ],
+   "en": "Byston Well",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "コモン",
+    "コモンの民",
+    "コモン人"
+   ],
+   "en": "the Common (world), Commons (people), a Common",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "ウォ・ランドン"
+   ],
+   "en": "Wa Landon",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "ボッブ・レッス"
+   ],
+   "en": "Bob Less",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "カ・オス"
+   ],
+   "en": "Ka Os",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "ワーラー・カーレン"
+   ],
+   "en": "Warra Carren",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "地上",
+    "地上界"
+   ],
+   "en": "Upper Earth (\"the surface\" only when it means ground level)",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "地上人"
+   ],
+   "en": "Upper Earther (formal), someone from Upper Earth",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "聖戦士"
+   ],
+   "en": "holy warrior",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "騎士団"
+   ],
+   "en": "knights / order of knights",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "騎士団長"
+   ],
+   "en": "knight commander",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "御館様"
+   ],
+   "en": "my lord / his lordship",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "オーラ"
+   ],
+   "en": "Aura",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "オーラ力"
+   ],
+   "en": "Aura Power",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "霊力"
+   ],
+   "en": "spirit power",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "オーラ・マシン"
+   ],
+   "en": "Aura Machine",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "オーラ・バトラー"
+   ],
+   "en": "Aura Battler",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "オーラ・ボム"
+   ],
+   "en": "Aura Bomb",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "オーラ・シップ"
+   ],
+   "en": "Aura Ship",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "オーラ・ボンバー"
+   ],
+   "en": "Aura Bomber",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "オーラ・ファイター"
+   ],
+   "en": "Aura Fighter",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "オーラ・バトル・シップ"
+   ],
+   "en": "Aura Battle Ship",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "巨大戦艦"
+   ],
+   "en": "giant battleship",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "ウィング・キャリバー"
+   ],
+   "en": "Wing Caliber",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "グライ・ウィング"
+   ],
+   "en": "Gly Wing",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "オーラ・コンバーター",
+    "コンバーター"
+   ],
+   "en": "Aura Converter / converter",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "オーラ・バリア"
+   ],
+   "en": "Aura Barrier",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "オーラ増幅器"
+   ],
+   "en": "Aura Amplifier",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "オーラマルス"
+   ],
+   "en": "Aura Muscle",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "マルス"
+   ],
+   "en": "Muscle",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "オーラ・ロード"
+   ],
+   "en": "Aura Road",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "オーラの光"
+   ],
+   "en": "Aura light",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "ハイパー",
+    "ハイパー化"
+   ],
+   "en": "hyper / go hyper",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "フレイ・ボム"
+   ],
+   "en": "Flei Bomb",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "機械の館"
+   ],
+   "en": "Machine Hall",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "機体"
+   ],
+   "en": "machine, unit",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "開発"
+   ],
+   "en": "develop",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "フェラリオ"
+   ],
+   "en": "Ferario",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "エ・フェラリオ"
+   ],
+   "en": "E Ferario",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "ミ・フェラリオ"
+   ],
+   "en": "Mi Ferario",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "チ・フェラリオ"
+   ],
+   "en": "Chi Ferario",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "ガロウ・ラン"
+   ],
+   "en": "Garou Ran",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "強獣"
+   ],
+   "en": "Fierce Beast",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "飛竜",
+    "パンツァー・ドラグーン"
+   ],
+   "en": "wyvern / Panzer Dragoon",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "ガッター"
+   ],
+   "en": "Gatter",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "ギャラウー"
+   ],
+   "en": "Gyarawoo",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "ルグウ"
+   ],
+   "en": "Rugwu",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "グリムリー"
+   ],
+   "en": "Grimmrie",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "キマイラグ"
+   ],
+   "en": "Kimairag",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "ドラウゲン"
+   ],
+   "en": "Drowgen",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "アマゴローン"
+   ],
+   "en": "Amagoroon",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "ルーバック"
+   ],
+   "en": "Rubac",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "メット"
+   ],
+   "en": "Met (distance/length unit)",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "リル"
+   ],
+   "en": "Lil (distance unit)",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "ツォー"
+   ],
+   "en": "Zwo",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "語り部"
+   ],
+   "en": "storyteller",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "ギブン家"
+   ],
+   "en": "House Givun",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "ゼラーナ隊"
+   ],
+   "en": "the Zelana crew",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "黒金の刃騎士団"
+   ],
+   "en": "Order of the Black Blade",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "赤い三騎士"
+   ],
+   "en": "Red Three Knights",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "水牢"
+   ],
+   "en": "water prison",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "嵐の玉"
+   ],
+   "en": "Storm Orb",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "ＩＢＮ"
+   ],
+   "en": "IBN",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "家老"
+   ],
+   "en": "chief retainer",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "殿"
+   ],
+   "en": "Lord/Lady/Sir by rank (or drop)",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "様"
+   ],
+   "en": "Lord/Lady/my lord",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "姫"
+   ],
+   "en": "Princess",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "カーロ・ギブン"
+   ],
+   "en": "Carlo Givun",
+   "category": "term"
+  },
+  {
+   "jp": [
+    "アの国",
+    "ア"
+   ],
+   "en": "Land of A (never a bare \"A\" in a sentence)",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "リの国",
+    "リ"
+   ],
+   "en": "Land of Ri / Ri",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ミの国",
+    "ミ"
+   ],
+   "en": "Mi",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "クの国",
+    "ク"
+   ],
+   "en": "Ku",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ナの国",
+    "ナ"
+   ],
+   "en": "Na",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ラウの国",
+    "ラウ"
+   ],
+   "en": "Rau",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ケムの国",
+    "ケム"
+   ],
+   "en": "Kem",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ラース・ワウ"
+   ],
+   "en": "Raas Wau",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ドレイク城"
+   ],
+   "en": "Castle Drake",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "トルール城"
+   ],
+   "en": "Castle Trurl",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "エルフ城"
+   ],
+   "en": "Castle Elf",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "キロン城"
+   ],
+   "en": "Castle Kiron",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "タータラ城"
+   ],
+   "en": "Castle Tartara",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ウロポロス城",
+    "ウロボロス城"
+   ],
+   "en": "Castle Ouroboros",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ケミ城"
+   ],
+   "en": "Castle Kemi",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "アゲの町"
+   ],
+   "en": "town of Age",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ギナの町"
+   ],
+   "en": "town of Gina",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ビアンの町"
+   ],
+   "en": "town of Bian",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "アッサーブの森"
+   ],
+   "en": "Assarb Forest",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ザラルの森"
+   ],
+   "en": "Zaral Forest",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "クリスタルの森"
+   ],
+   "en": "Crystal Forest",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "アカシャの森"
+   ],
+   "en": "Akasha Forest",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ファンロンの森"
+   ],
+   "en": "Fanlon Forest",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ロアドの森"
+   ],
+   "en": "Roado Forest",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "レッド・バーの砦"
+   ],
+   "en": "Fort Red Bar",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ナブロの砦"
+   ],
+   "en": "Fort Nabro",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "クスタンガの丘"
+   ],
+   "en": "Kustanga Hill",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ゲシュタルの谷"
+   ],
+   "en": "Geshtal Valley",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "カラカラの山岳地帯",
+    "カラカラ"
+   ],
+   "en": "Karakara Mountains / Karakara",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "リュカー山脈"
+   ],
+   "en": "Lycaw Mountains",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ボンヤー山"
+   ],
+   "en": "Mt. Bonyar",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ミラブロ山"
+   ],
+   "en": "Mt. Mirabro",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "イヌチャンマウンテン"
+   ],
+   "en": "Mt. Inuchan",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "マウンテンキャスウェル"
+   ],
+   "en": "Mt. Caswell",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "マウンテンボンレス"
+   ],
+   "en": "Mt. Bonless",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "マウンテンファラン"
+   ],
+   "en": "Mt. Faran",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "多島海"
+   ],
+   "en": "Sea of Isles",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "レンの海"
+   ],
+   "en": "Sea of Ren",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "ミヤランの海"
+   ],
+   "en": "Sea of Miyaran",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "オレグーの海"
+   ],
+   "en": "Sea of Oregu",
+   "category": "places"
+  },
+  {
+   "jp": [
+    "嵐の壁"
+   ],
+   "en": "Wall of Storms",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "月の森"
+   ],
+   "en": "Moon Forest",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "ナブロの砦"
+   ],
+   "en": "Fort Nabro",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "カラカラ山脈"
+   ],
+   "en": "Karakara Mountains",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "タール砂漠"
+   ],
+   "en": "Thar Desert",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "霧の谷"
+   ],
+   "en": "Valley of Mist",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "メニ・アイランド海"
+   ],
+   "en": "Many Island Sea",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "リアンの海岸"
+   ],
+   "en": "Rian coast",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "インテラン"
+   ],
+   "en": "Interan",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "オージ"
+   ],
+   "en": "Oji",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "スィー・ウィード"
+   ],
+   "en": "Sea Weed",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "防衛隊"
+   ],
+   "en": "Defense Force",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "海上防衛隊"
+   ],
+   "en": "Maritime Defense Force",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "皆川"
+   ],
+   "en": "Minagawa",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "エイブ艦長"
+   ],
+   "en": "Captain Eib",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "ハリコフ"
+   ],
+   "en": "Kharkov",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "モンロー"
+   ],
+   "en": "Monroe",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "カールビンソン"
+   ],
+   "en": "Carl Vinson",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "トリプラー"
+   ],
+   "en": "Tripler",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "カチューシャ"
+   ],
+   "en": "Katyusha",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "オーラ・クルーザー"
+   ],
+   "en": "Aura Cruiser",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "軽量オーラマルス"
+   ],
+   "en": "Light Aura Muscle",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "オーラ・ノズル"
+   ],
+   "en": "Aura Nozzle",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "オーラ・ノヴァ砲"
+   ],
+   "en": "Aura Nova Cannon",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "オーラ・ラム・ジェット"
+   ],
+   "en": "Aura Ram Jet",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "ルフトン"
+   ],
+   "en": "Lufton (weight unit)",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "聖戦士伝説"
+   ],
+   "en": "Legend of the Holy Warriors",
+   "category": "script terms"
+  },
+  {
+   "jp": [
+    "ダンバイン"
+   ],
+   "en": "Dunbine",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ビルバイン"
+   ],
+   "en": "Billbine",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "サーバイン"
+   ],
+   "en": "Sirbine",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ゼルバイン"
+   ],
+   "en": "Zerbine",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ズワァース"
+   ],
+   "en": "Zwauth",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ズワウス"
+   ],
+   "en": "Zwaus",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ダーナ・オシー"
+   ],
+   "en": "Dana O'Shee",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ボゾン"
+   ],
+   "en": "Bozon",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ボチューン"
+   ],
+   "en": "Bochune",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ボテューン"
+   ],
+   "en": "Botune",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ゲド"
+   ],
+   "en": "Gedo",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ドラムロ"
+   ],
+   "en": "Drumlo",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ビランビー"
+   ],
+   "en": "Virunvee",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "レプラカーン"
+   ],
+   "en": "Leprechaun",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ビアレス"
+   ],
+   "en": "Vierres",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ライネック"
+   ],
+   "en": "Wryneck",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "バストール"
+   ],
+   "en": "Bastole",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "アルダム"
+   ],
+   "en": "Aldam",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ギトール"
+   ],
+   "en": "Gitorl",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ガドラム"
+   ],
+   "en": "Gadrum",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ドロ"
+   ],
+   "en": "Dolo",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "グナン"
+   ],
+   "en": "Gnan",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "タンギー"
+   ],
+   "en": "Tangie",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ガラバ"
+   ],
+   "en": "Gallaba",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ブブリィ"
+   ],
+   "en": "Bubury",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "シュット"
+   ],
+   "en": "Schut",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ミュー"
+   ],
+   "en": "Mue",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "バラウ"
+   ],
+   "en": "Barraw",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "フォウ"
+   ],
+   "en": "Fou",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ズロン"
+   ],
+   "en": "Zlon",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ジームルグ"
+   ],
+   "en": "Simurgh",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ナムワン"
+   ],
+   "en": "Numwon",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ゼラーナ"
+   ],
+   "en": "Zelana",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ブル・ベガー"
+   ],
+   "en": "Bull-Beggar",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "グリムリー"
+   ],
+   "en": "Grimmrie",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "スプリガン"
+   ],
+   "en": "Spriggan",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ウィル・ウィプス"
+   ],
+   "en": "Will-Wips",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ゲア・ガリング"
+   ],
+   "en": "Gyre-Garing",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "グラン・ガラン"
+   ],
+   "en": "Gran-Garan",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ゴラオン"
+   ],
+   "en": "Graon",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ヨルムーンガント"
+   ],
+   "en": "Jormungand",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "コブラ"
+   ],
+   "en": "Cobra",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "ファントム"
+   ],
+   "en": "Phantom",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "イーグル"
+   ],
+   "en": "Eagle",
+   "category": "machines"
+  },
+  {
+   "jp": [
+    "パンツァー"
+   ],
+   "en": "Panzer",
+   "category": "machines"
+  }
+ ],
+ "name_sources": {
+  "machines": "https://ja.wikipedia.org/wiki/オーラマシン for spellings printed there; others by own romanisation"
+ }
+}

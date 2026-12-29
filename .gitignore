@@ -1,0 +1,23 @@
+# original game data, local builds and downloads
+/incoming/
+/work/source/
+/work/build/
+/work/output/
+/work/emulator/
+/work/playtests/
+/work/venv/
+/work/ui/gfx/
+/work/ui/font_*.png
+*.bin
+*.cue
+*.chd
+*.iso
+*.xdelta
+*.mcd
+/tools/*.exe
+# translation working files; only the *.en.json copies are committed (tools/strip_jp.py)
+/work/translation/**
+!/work/translation/*/
+!/work/translation/**/*.en.json
+__pycache__/
+*.log

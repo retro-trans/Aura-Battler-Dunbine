@@ -1,0 +1,171 @@
+{
+ "title": {
+  "source": "image 0x77f80",
+  "elements": [
+   {
+    "id": 0,
+    "name": "logo_subtitle",
+    "x": 100,
+    "y": 232,
+    "w": 440,
+    "h": 34
+   },
+   {
+    "id": 1,
+    "name": "menu",
+    "x": 210,
+    "y": 316,
+    "w": 230,
+    "h": 104
+   },
+   {
+    "id": 2,
+    "name": "copyright",
+    "x": 25,
+    "y": 430,
+    "w": 275,
+    "h": 28
+   },
+   {
+    "id": 3,
+    "name": "publisher",
+    "x": 410,
+    "y": 428,
+    "w": 200,
+    "h": 28
+   }
+  ]
+ },
+ "castle": {
+  "source": "commands_a/b images, places table",
+  "elements": [
+   {
+    "id": 0,
+    "name": "place_banner",
+    "x": 140,
+    "y": 34,
+    "w": 360,
+    "h": 70
+   },
+   {
+    "id": 1,
+    "name": "command_up",
+    "x": 272,
+    "y": 352,
+    "w": 96,
+    "h": 32
+   },
+   {
+    "id": 2,
+    "name": "command_left",
+    "x": 222,
+    "y": 386,
+    "w": 96,
+    "h": 28
+   },
+   {
+    "id": 3,
+    "name": "command_right",
+    "x": 320,
+    "y": 386,
+    "w": 96,
+    "h": 28
+   },
+   {
+    "id": 4,
+    "name": "command_down",
+    "x": 272,
+    "y": 416,
+    "w": 96,
+    "h": 30
+   }
+  ]
+ },
+ "save": {
+  "source": "ov3",
+  "elements": [
+   {
+    "id": 0,
+    "name": "slot_tabs",
+    "x": 30,
+    "y": 45,
+    "w": 250,
+    "h": 32
+   },
+   {
+    "id": 1,
+    "name": "mode_counter",
+    "x": 490,
+    "y": 40,
+    "w": 100,
+    "h": 44
+   },
+   {
+    "id": 2,
+    "name": "file_row",
+    "x": 58,
+    "y": 92,
+    "w": 526,
+    "h": 80
+   },
+   {
+    "id": 3,
+    "name": "empty_row",
+    "x": 58,
+    "y": 334,
+    "w": 526,
+    "h": 80
+   },
+   {
+    "id": 4,
+    "name": "message",
+    "x": 128,
+    "y": 126,
+    "w": 320,
+    "h": 96
+   }
+  ]
+ },
+ "choice": {
+  "source": "scripts",
+  "elements": [
+   {
+    "id": 0,
+    "name": "speaker_name",
+    "x": 18,
+    "y": 308,
+    "w": 120,
+    "h": 24
+   },
+   {
+    "id": 1,
+    "name": "dialogue",
+    "x": 138,
+    "y": 330,
+    "w": 456,
+    "h": 112
+   },
+   {
+    "id": 2,
+    "name": "choice_highlight",
+    "x": 138,
+    "y": 386,
+    "w": 456,
+    "h": 28
+   }
+  ]
+ },
+ "prologue": {
+  "source": "movie 0",
+  "elements": [
+   {
+    "id": 0,
+    "name": "text",
+    "x": 90,
+    "y": 84,
+    "w": 460,
+    "h": 324
+   }
+  ]
+ }
+}
